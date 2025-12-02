@@ -37,7 +37,7 @@ from neural_compressor.torch.utils import is_transformers_imported, SaveLoadForm
 if is_transformers_imported():
     import transformers
 
-    SUPPORTED_LAYERS = [nn.Linear, transformers.modeling_utils.Conv1D]
+    SUPPORTED_LAYERS = [nn.Linear, transformers.pytorch_utils.Conv1D]
 else:
     SUPPORTED_LAYERS = [nn.Conv1d, nn.Linear]
 
